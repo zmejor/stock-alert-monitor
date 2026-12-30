@@ -1,0 +1,15 @@
+# 本地配置与运行产物（不要提交）
+logs/
+__pycache__/
+*.pyc
+*.log
+config.ini.bak-*
+state.json
+heartbeat.json
+auto_tune_state.json
+housekeeping_state.json
+review_status.json
+watchdog_status.json
+monitor_stop.json
+wxplugin_qr.png
+python/
